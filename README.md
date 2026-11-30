@@ -90,6 +90,11 @@ Selection rules:
   - Pricing reality: Free daily points; paid plans run roughly $4.99 to $249.99/month depending on point volume; unused points often do not roll over.
   - Limitation: A subscription is not unlimited access to every model; expensive media bots can drain points quickly.
 
+- **[WebGPT](https://gptweb.ru/)** - Russian-language hosted assistant with GPT, Claude, Gemini, and DeepSeek in one web interface, alongside image and video generation.
+  - Actually best at: Comparing responses from several model providers in one browser workflow with billing in rubles and Russian card or SBP support.
+  - Pricing reality: The [public pricing page](https://gptweb.ru/#pricing) lists five messages per day on basic models for free; paid plans start at 490 RUB/month (checked 2026-11-30).
+  - Limitation: The free plan is limited to basic models, and the [privacy policy](https://gptweb.ru/policy) says prompts can be sent to third-party model providers.
+
 - **[DeepSeek](https://www.deepseek.com/)** - Low-cost model provider with a free consumer chat and prepaid developer API.
   - Actually best at: Price-sensitive experimentation, high-volume API tests, and reasoning tasks where marginal cost matters.
   - Pricing reality: Consumer chat is free; API is prepaid token billing, with deepseek-flash far cheaper than frontier flagship APIs.

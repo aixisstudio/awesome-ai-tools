@@ -293,6 +293,11 @@ Selection rules:
   - Pricing reality: GPL-3.0 software is free; local GPUs, cloud GPUs, model storage, and maintenance are the real costs.
   - Limitation: Steep learning curve, fragile dependency chains, and workflow files that may break when custom nodes change.
 
+- **[Kite](https://kite.new/)** - UI design canvas that AI agents and a team share: Claude, ChatGPT, Cursor or Codex connect through a hosted MCP server and draw editable frames, text, components and auto layout.
+  - Actually best at: Letting coding agents draft real, editable screens your team then refines in the same file, and copying frames out as HTML, React or Tailwind.
+  - Pricing reality: Free plan with unlimited editors, 3 files and 200 agent actions a day (no AI credits; agents run on your own Claude/ChatGPT/Cursor plan). Pro $16 per editor/month billed yearly or $20 monthly.
+  - Limitation: Young product with a smaller plugin and template ecosystem than Figma; it does not generate images itself.
+
 ## 6. Video generation, avatars, and editing
 
 - **[Runway](https://runway.com/)** - Creative AI video suite combining multiple generation models, editing, upscaling, audio, and production workflows.

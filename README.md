@@ -96,7 +96,7 @@ A curated list of the best AI tools — chatbots, image, code, audio, agents
 | [LiteLLM](https://github.com/BerriAI/litellm) | One API → all providers |
 | [vLLM](https://github.com/vllm-project/vllm) | High-throughput inference |
 | [Ollama](https://ollama.com/) | Local model runner |
-| [Sandscale](https://sandscale.dev/) | Firecracker microVM sandboxes for AI coding agents |
+| [Sandscale](https://sandscale.dev/) | Moves coding-agent work off the laptop. Each developer gets up to 30 environments, each with up to 16 cores and 32 GB of memory. |
 
 ---
 Maintained by [aixisstudio](https://github.com/aixisstudio) — author of [Wiretap](https://github.com/aixisstudio/Wiretap), the open-source application firewall.

@@ -105,6 +105,11 @@ Selection rules:
   - Pricing reality: Free accounts no longer receive recurring included inference credits in current documentation; PRO is $9/month and includes only $2 of compute credits.
   - Limitation: It is not an unlimited flat chatbot subscription; model provider, latency, context length, and cost can vary from one message to the next.
 
+- **[Orkas](https://orkas.ai/?source=gh_aixiss_assist)** - Desktop AI workspace for macOS and Windows that combines research, writing, and file-based work.
+  - Actually best at: Turning project documents and a source brief into an editable report or presentation.
+  - Pricing reality: The app is free to download with welcome credits. Hosted models and services use credits, and your own provider may bill for usage. [Official pricing](https://orkas.ai/pricing/?source=gh_aixiss_assist), checked December 3, 2026.
+  - Limitation: Included official-model access depends on the account, sign-in, and available credits.
+
 ## 2. Coding, app building, and software agents
 
 - **[Cursor](https://cursor.com/)** - AI-first code editor built around agentic editing, repo context, inline help, and model choice.

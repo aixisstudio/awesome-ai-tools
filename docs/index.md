@@ -84,6 +84,7 @@ A curated list of the best AI tools — chatbots, image, code, audio, agents
 | [SciSpace](https://scispace.com/) | Chat with papers |
 | [Semantic Scholar](https://www.semanticscholar.org/) | AI-powered academic search |
 | [Explainpaper](https://www.explainpaper.com/) | Highlights → explanations |
+| [DeedArc Case Assistant](https://deedarc.com/security/) | Source-linked search within documents attached to a signed-in UK property bridging case |
 
 ## 🏗️ Infrastructure for AI products
 

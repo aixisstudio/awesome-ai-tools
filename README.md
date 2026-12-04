@@ -2,7 +2,7 @@
 
 **English** | [Français](README.fr.md) | [Español](README.es.md) | [中文](README.zh-CN.md) | [日本語](README.ja.md) | [Русский](README.ru.md)
 
-An opinionated map of AI tools that are actually useful in late 2026. This is not a directory of every product with an AI label. It is a buyer's shortlist: 69 tools, what each one is genuinely best at, what the pricing page does not make obvious, and where each tool tends to disappoint.
+An opinionated map of AI tools that are actually useful in late 2026. This is not a directory of every product with an AI label. It is a buyer's shortlist: 70 tools, what each one is genuinely best at, what the pricing page does not make obvious, and where each tool tends to disappoint.
 
 Last fact-check pass: **2026-11-29**. Prices are public list prices in USD unless noted, before tax, and they change often. Treat every number as a snapshot, not a permanent truth.
 
@@ -213,6 +213,11 @@ Selection rules:
   - Actually best at: Summarizing, questioning, and synthesizing a fixed corpus of PDFs, docs, links, and notes with citations back to sources.
   - Pricing reality: Free access exists; higher source and feature limits come through Google AI Plus, Pro, Ultra, or qualifying Workspace plans.
   - Limitation: It is strongest inside a bounded source set; it is not a full web-wide answer engine or a replacement for reading primary material.
+
+- **[DeedArc Case Assistant](https://deedarc.com/security/)** - Source-linked document search inside a UK limited company’s property bridging finance case.
+  - Actually best at: Finding and opening the original passages behind answers drawn from text and images in case attachments.
+  - Pricing reality: DeedArc charges borrowers no broker fee. The lender pays DeedArc if the loan funds, and lender interest and fees are separate. [Published fees](https://deedarc.com/help/#fees), checked December 4, 2026.
+  - Limitation: It requires a signed-in DeedArc case and searches files attached to that case. The lender makes credit decisions.
 
 ## 4. Research and scientific literature tools
 

@@ -189,6 +189,11 @@ Selection rules:
   - Pricing reality: Chat is $29/month for 5 seats; serious workflow plans jump to roughly $1,000/month and up billed annually.
   - Limitation: The cheap chat tier is not the automation platform; evaluate credits and workflow volume before assuming it is a low-cost tool.
 
+- **[Lead Scorer](https://lead-scorer.com/mcp-server)** - Connects AI agents to a shared B2B marketing and sales workspace over OAuth MCP.
+  - Actually best at: Using the same workspace to follow market conversations, plan and schedule approved LinkedIn content, qualify prospects, and track opportunities through closing.
+  - Pricing reality: The core CRM and standard MCP access are free with an account. Pro starts at €99/month. Some enrichment and scoring operations use credits.
+  - Limitation: Content Studio is in early access. Workspace access requires authentication and paid operations remain subject to the workspace plan.
+
 - **[Writer](https://writer.com/)** - Enterprise AI writing and agent platform with brand, compliance, knowledge, and model controls.
   - Actually best at: Regulated or brand-sensitive organizations that need governed AI output across many teams.
   - Pricing reality: Starter is a limited self-serve team plan; Enterprise is custom and uses credits for model and agent consumption.

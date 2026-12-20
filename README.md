@@ -179,6 +179,11 @@ Selection rules:
   - Pricing reality: Free tier; Pro is $30/member/month monthly or $144/member/year; Enterprise is sold through the Superhuman suite.
   - Limitation: It is expensive if used only as a spelling checker, and generated rewrites can flatten a distinctive voice.
 
+- **[ReMynd](https://remyndai.com)** - macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support.
+  - Actually best at: Remembering what you saw, heard and did on your Mac, and letting AI agents query it over MCP.
+  - Pricing reality: Freemium; MCP support is on the free plan.
+  - Limitation: macOS only; cloud AI is zero-retention.
+
 - **[Jasper](https://www.jasper.ai/)** - Marketing AI platform with brand voice, campaign workflows, agents, and governance.
   - Actually best at: Marketing teams that need on-brand variations across channels rather than one-off copy generation.
   - Pricing reality: Pro is $69/month monthly or $59/month annual for one seat; Business is custom, commonly annual, with some advanced usage metered by credits.

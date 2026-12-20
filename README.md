@@ -444,6 +444,11 @@ Selection rules:
   - Pricing reality: Inference is passed through at provider list prices, but credit purchases carry a platform fee, commonly 5.5% on Standard and 8% on Business.
   - Limitation: An extra intermediary adds data-flow, logging, availability, and compliance questions that direct provider contracts may avoid.
 
+- **[SealedIn](https://sealedin.ai/)** - Privacy-focused AI router with no account, email or registration required, offering uncensored models and abliterated routes.
+  - Actually best at: Selecting open-weight models explicitly and discovering current models, prices and documentation through a public MCP endpoint.
+  - Pricing reality: [MCP discovery](https://sealedin.ai/mcp) is free without an API key; inference is separately prepaid with USDC on Solana. [Token prices](https://sealedin.ai/models) checked December 20, 2026.
+  - Limitation: Beta service; uncensored and abliterated labels describe model behavior, not privacy guarantees. Review the [trust boundaries](https://sealedin.ai/trust); the public HTTPS MCP endpoint does not independently attest the inference path.
+
 ## Privacy and data-use questions that matter more than benchmarks
 
 Before connecting any tool to real work, answer these in writing:

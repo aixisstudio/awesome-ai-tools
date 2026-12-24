@@ -75,6 +75,10 @@ Selection rules:
   - Pricing reality: A free consumer version exists; meaningful app integration is tied to Microsoft 365 Personal, Premium, or business licenses rather than a simple standalone Copilot fee.
   - Limitation: Licensing is confusing, some AI benefits apply only to the subscription owner, and advanced agents can be metered separately.
 
+- **[Seb AI](https://sebaioffical.lovable.app)** — Free AI chat, no sign-up, with tools and reasoning; trained by Seb AI Inc. (URL spelling intentional)
+  - Actually best at: Free chat with a choice of models, plus API access.
+  - Pricing reality: Free S1 Mini, S1, S1 Pro, S2 Coder and S3; premium S4 and S4.1.
+  - Limitation: Newer, smaller provider than the major assistants.
 - **[Perplexity](https://www.perplexity.ai/)** - Answer engine built around cited web research rather than a blank chat box.
   - Actually best at: Fast source discovery, comparison research, market scans, and questions where citations matter.
   - Pricing reality: Free tier; Pro starts at $17/month billed annually; Max starts at $167/month billed annually; API is separate.

@@ -364,6 +364,12 @@ Selection rules:
   - Pricing reality: Free tier is limited; paid plans scale by transcription hours, AI features, and export quality.
   - Limitation: AI cleanup cannot rescue unusably bad source audio, and transcript-based editing is less natural for highly visual or frame-accurate work.
 
+- **[LobbyClip](https://www.lobbyclip.com/)** - Turns two photos into short Hotel Lobby-style duo videos of friends, couples or pets.
+  - Actually best at: A focused two-photo duo scene, exporting 1–15-second MP4 at 480p/720p in three aspect ratios.
+  - Pricing reality: $4.99 per 480p video or $8.99 per 720p video, one-time with optional prepaid packs and no subscription; free PNG layout preview is separate from AI video.
+  - Trial limits: One lifetime 3-second 480p clip for eligible Google accounts, during daily trial hours and subject to capacity; no permanent free video tier.
+  - Limitation: Maximum clip length is 15 seconds; no public API or timeline editor. Check the linked official privacy/terms for uploaded-photo and reuse conditions.
+
 ## 7. Audio, voice, music, and transcription
 
 - **[ElevenLabs](https://elevenlabs.io/)** - Voice, speech-to-text, dubbing, music, sound effects, conversational agents, and voice cloning platform.

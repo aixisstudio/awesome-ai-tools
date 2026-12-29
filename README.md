@@ -2,7 +2,7 @@
 
 **English** | [Français](README.fr.md) | [Español](README.es.md) | [中文](README.zh-CN.md) | [日本語](README.ja.md) | [Русский](README.ru.md)
 
-An opinionated map of AI tools that are actually useful in late 2026. This is not a directory of every product with an AI label. It is a buyer's shortlist: 70 tools, what each one is genuinely best at, what the pricing page does not make obvious, and where each tool tends to disappoint.
+An opinionated map of AI tools that are actually useful in late 2026. This is not a directory of every product with an AI label. It is a buyer's shortlist: 78 tools, what each one is genuinely best at, what the pricing page does not make obvious, and where each tool tends to disappoint.
 
 Last fact-check pass: **2026-11-29**. Prices are public list prices in USD unless noted, before tax, and they change often. Treat every number as a snapshot, not a permanent truth.
 
@@ -114,9 +114,9 @@ Selection rules:
   - Pricing reality: Free accounts no longer receive recurring included inference credits in current documentation; PRO is $9/month and includes only $2 of compute credits.
   - Limitation: It is not an unlimited flat chatbot subscription; model provider, latency, context length, and cost can vary from one message to the next.
 
-- **[Orkas](https://orkas.ai/?source=gh_aixiss_assist)** - Desktop AI workspace for macOS and Windows that combines research, writing, and file-based work.
+- **[Orkas](https://orkas.ai/)** - Desktop AI workspace for macOS and Windows that combines research, writing, and file-based work.
   - Actually best at: Turning project documents and a source brief into an editable report or presentation.
-  - Pricing reality: The app is free to download with welcome credits. Hosted models and services use credits, and your own provider may bill for usage. [Official pricing](https://orkas.ai/pricing/?source=gh_aixiss_assist), checked December 3, 2026.
+  - Pricing reality: The app is free to download with welcome credits. Hosted models and services use credits, and your own provider may bill for usage. [Official pricing](https://orkas.ai/pricing/), checked December 3, 2026.
   - Limitation: Included official-model access depends on the account, sign-in, and available credits.
 
 ## 2. Coding, app building, and software agents
@@ -321,6 +321,11 @@ Selection rules:
   - Actually best at: Creators who want image, text, and short-video generation on one canvas without bringing their own model API keys.
   - Pricing reality: New accounts receive 100 welcome credits. English pages sell prepaid USD packs that do not auto-renew; 30-day packs are $7.99 / $14.99 / $59.99, and 365-day packs are $5.99 / $14.99 / $53.99. Chinese pages have a separate CNY price list.
   - Limitation: Sign-in is required to generate. This is a preview site embedding the MIT-licensed Infinite Canvas workbench; it is not an official Infinite Canvas or Kunrou AI product, and there is no official public GitHub repository.
+- **[Kite](https://kite.new/)** - UI design canvas that AI agents and a team share: Claude, ChatGPT, Cursor or Codex connect through a hosted MCP server and draw editable frames, text, components and auto layout.
+  - Actually best at: Letting coding agents draft real, editable screens your team then refines in the same file, and copying frames out as HTML, React or Tailwind.
+  - Pricing reality: Free plan with unlimited editors, 3 files and 200 agent actions a day (no AI credits; agents run on your own Claude/ChatGPT/Cursor plan). Pro $16 per editor/month billed yearly or $20 monthly.
+  - Limitation: Young product with a smaller plugin and template ecosystem than Figma; it does not generate images itself.
+
 
 ## 6. Video generation, avatars, and editing
 

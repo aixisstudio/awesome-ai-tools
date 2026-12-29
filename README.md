@@ -293,6 +293,11 @@ Selection rules:
   - Pricing reality: GPL-3.0 software is free; local GPUs, cloud GPUs, model storage, and maintenance are the real costs.
   - Limitation: Steep learning curve, fragile dependency chains, and workflow files that may break when custom nodes change.
 
+- **[Nor Canvas](https://norcanvas.com/)** - Hosted infinite-canvas workbench for generating, connecting, and recombining images, text, and short videos.
+  - Actually best at: Creators who want image, text, and short-video generation on one canvas without bringing their own model API keys.
+  - Pricing reality: New accounts receive 100 welcome credits. English pages sell prepaid USD packs that do not auto-renew; 30-day packs are $7.99 / $14.99 / $59.99, and 365-day packs are $5.99 / $14.99 / $53.99. Chinese pages have a separate CNY price list.
+  - Limitation: Sign-in is required to generate. This is a preview site embedding the MIT-licensed Infinite Canvas workbench; it is not an official Infinite Canvas or Kunrou AI product, and there is no official public GitHub repository.
+
 ## 6. Video generation, avatars, and editing
 
 - **[Runway](https://runway.com/)** - Creative AI video suite combining multiple generation models, editing, upscaling, audio, and production workflows.

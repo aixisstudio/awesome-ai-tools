@@ -238,6 +238,11 @@ Selection rules:
   - Pricing reality: DeedArc charges borrowers no broker fee. The lender pays DeedArc if the loan funds, and lender interest and fees are separate. [Published fees](https://deedarc.com/help/#fees), checked December 4, 2026.
   - Limitation: It requires a signed-in DeedArc case and searches files attached to that case. The lender makes credit decisions.
 
+- **[GoatHub 58q8](https://www.58q8.com/compare)** - AI tool selection checker that verifies free quota, watermark, commercial-use terms, and direct access from China field by field before you pay, with 24 workflow scene packs and a 16-dimension no-score comparison.
+  - Actually best at: The pre-purchase check for Chinese creators and small teams: is the free tier actually usable, does output carry a watermark, can it be used commercially, and does it work from China without extra network setup. Deep-verified facts cover 30 tools (10 confirmed direct-from-China), each tied to official sources with a check date.
+  - Pricing reality: Free to use, no account needed for the comparison, scene, and China-direct pages. Checked December 29, 2026.
+  - Limitation: The interface is Chinese-first, and the deep-verified set is deliberately small (30 tools) rather than exhaustive, so it complements rather than replaces checking a vendor's own pricing page.
+
 ## 4. Research and scientific literature tools
 
 - **[Elicit](https://elicit.com/)** - AI research assistant for literature search, extraction, systematic review, and research reports.

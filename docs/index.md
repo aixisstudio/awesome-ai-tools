@@ -10,6 +10,8 @@ A curated list of the best AI tools — chatbots, image, code, audio, agents
 | [Gemini](https://gemini.google.com/) | Google's multimodal assistant |
 | [Mistral Le Chat](https://chat.mistral.ai/) | Fast European open-weights assistant |
 | [Perplexity](https://www.perplexity.ai/) | Answer engine with live citations |
+| [WebGPT](https://gptweb.ru/) | Russian-language multi-model assistant (GPT, Claude, Gemini, DeepSeek) |
+| [Seb AI](https://sebaioffical.lovable.app) | Free AI chat without sign-up, with tools and reasoning |
 
 ## 🖼️ Image
 | Tool | What it does |
@@ -20,6 +22,8 @@ A curated list of the best AI tools — chatbots, image, code, audio, agents
 | [ComfyUI](https://github.com/comfyanonymous/ComfyUI) | Node-based image pipelines |
 | [Leonardo.ai](https://leonardo.ai/) | Production-grade asset generation |
 | [Ideogram](https://ideogram.ai/) | Best text-in-image rendering |
+| [Nor Canvas](https://norcanvas.com/) | Infinite-canvas workbench combining image, text and short-video generation |
+| [Kite](https://kite.new/) | AI design canvas shared with coding agents via MCP |
 
 ## 💻 Code
 | Tool | What it does |
@@ -46,6 +50,7 @@ A curated list of the best AI tools — chatbots, image, code, audio, agents
 | [Runway](https://runwayml.com/) | Gen-3 video editing suite |
 | [Pika](https://pika.art/) | Accessible video gen |
 | [Luma Dream Machine](https://lumalabs.ai/) | Fast cinematic clips |
+| [LobbyClip](https://www.lobbyclip.com/) | Two photos to short duo videos (Hotel Lobby style) |
 
 ## 🤖 Agents & Automation
 | Tool | What it does |
@@ -55,6 +60,8 @@ A curated list of the best AI tools — chatbots, image, code, audio, agents
 | [LangChain](https://github.com/langchain-ai/langchain) | LLM application framework |
 | [CrewAI](https://github.com/crewAIInc/crewAI) | Multi-agent orchestration |
 | [Open Interpreter](https://github.com/OpenInterpreter/open-interpreter) | LLMs running code locally |
+| [Orkas](https://orkas.ai/) | Local-first desktop workspace coordinating specialist agents for reports and slides |
+| [Lead Scorer](https://lead-scorer.com/mcp-server) | B2B marketing/sales workspace driven over OAuth MCP |
 
 > Maintained by [aixisstudio](https://github.com/aixisstudio) — author of [Snitch](https://github.com/aixisstudio/Snitch).
 
@@ -95,6 +102,7 @@ A curated list of the best AI tools — chatbots, image, code, audio, agents
 | [LiteLLM](https://github.com/BerriAI/litellm) | One API → all providers |
 | [vLLM](https://github.com/vllm-project/vllm) | High-throughput inference |
 | [Ollama](https://ollama.com/) | Local model runner |
+| [SealedIn](https://sealedin.ai/) | Privacy-focused AI router with open-weight model selection and MCP discovery |
 
 ---
 Maintained by [aixisstudio](https://github.com/aixisstudio).

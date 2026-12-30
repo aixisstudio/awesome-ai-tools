@@ -270,6 +270,11 @@ Selection rules:
   - Pricing reality: Enterprise sales only; expect annual contracts rather than self-serve monthly pricing.
   - Limitation: Overkill for individual research, and the value depends heavily on which expensive content sources are included.
 
+- **[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)** - Free multilingual medical and public-health reference platform with 60 browser-private clinical tools, 52 health quiz methodologies, 134,700+ Vietnam BHYT facilities, 5 installable `SKILL.md` skills, and zero-auth Remote MCP (`https://healthvietnam.com/mcp`, 12 read-only tools).
+  - Actually best at: Evidence-referenced clinical calculations, WHO Asia-Pacific and international health quiz methodologies, and 15-language healthcare navigation without login or PHI upload (Zero-PHI).
+  - Pricing reality: Checked 2026-12-30: completely free and open access (`CC BY 4.0` public repository and CSV exports; no API key or paid tier for `/mcp` or `/openapi.json`).
+  - Limitation: Educational reference only (not medical advice or clinical diagnosis); anonymous `/mcp` requests have per-IP daily limits and automated HTTP clients must send a descriptive `User-Agent` header.
+
 ## 5. Image generation and design
 
 - **[Midjourney](https://www.midjourney.com/)** - High-aesthetic image and short-video generation service with a strong community style feedback loop.

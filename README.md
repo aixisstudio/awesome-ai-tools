@@ -375,6 +375,12 @@ Selection rules:
   - Trial limits: One lifetime 3-second 480p clip for eligible Google accounts, during daily trial hours and subject to capacity; no permanent free video tier.
   - Limitation: Maximum clip length is 15 seconds; no public API or timeline editor. Check the linked official privacy/terms for uploaded-photo and reuse conditions.
 
+- **[FastFaceSwap](https://fastfaceswap.live/)** - Real-time webcam face swap, anime/3D restyle and live outfit try-on, rendered on cloud GPUs and streamed back over WebRTC.
+  - Actually best at: Live use, restyling or swapping your face on camera during a stream or video call, without a local GPU.
+  - Pricing reality: One-time credit packs from $9.90 that never expire, billed per second; optional subscriptions from $15/month (checked 2026-12-30).
+  - Trial limits: 18 credits on sign-up (about 60s at 720p or 30s at 1080p); 1080p, watermark-free output and the virtual camera need a purchase.
+  - Limitation: Needs a stable internet connection because video is processed in the cloud; the lip-synced virtual mic needs the Windows desktop app (no macOS desktop app).
+
 ## 7. Audio, voice, music, and transcription
 
 - **[ElevenLabs](https://elevenlabs.io/)** - Voice, speech-to-text, dubbing, music, sound effects, conversational agents, and voice cloning platform.

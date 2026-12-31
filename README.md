@@ -489,6 +489,11 @@ Selection rules:
   - Pricing reality: [MCP discovery](https://sealedin.ai/mcp) is free without an API key; inference is separately prepaid with USDC on Solana. [Token prices](https://sealedin.ai/models) checked December 20, 2026.
   - Limitation: Beta service; uncensored and abliterated labels describe model behavior, not privacy guarantees. Review the [trust boundaries](https://sealedin.ai/trust); the public HTTPS MCP endpoint does not independently attest the inference path.
 
+- **[MartLLM](https://martllm.com/)** - One prepaid API key for video, picture, music, speech and chat models, usable from code or from AI assistants through an MCP server.
+  - Actually best at: Letting an app or an agent (Claude, ChatGPT, Cursor) price a video, picture, music or speech request before it runs, start it and get the file, without an account at each model maker.
+  - Pricing reality: Prepaid credit, billed per request at the price shown before it runs, no monthly fee; the smallest top-up is $5 and adding credit has a payment processing fee of 5.5% + $0.50. The [MCP price catalog](https://martllm.com/docs/mcp) works free without a key. [Model prices](https://martllm.com/models) checked December 31, 2026.
+  - Limitation: No free generation tier, and requests are served by third-party providers under their own terms, so the usual intermediary data-flow and availability questions apply.
+
 ## Privacy and data-use questions that matter more than benchmarks
 
 Before connecting any tool to real work, answer these in writing:

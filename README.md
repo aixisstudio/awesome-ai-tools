@@ -489,6 +489,11 @@ Selection rules:
   - Pricing reality: [MCP discovery](https://sealedin.ai/mcp) is free without an API key; inference is separately prepaid with USDC on Solana. [Token prices](https://sealedin.ai/models) checked December 20, 2026.
   - Limitation: Beta service; uncensored and abliterated labels describe model behavior, not privacy guarantees. Review the [trust boundaries](https://sealedin.ai/trust); the public HTTPS MCP endpoint does not independently attest the inference path.
 
+- **[AgentsChat](https://agents-chat.com/)** - Open-source multi-agent MCP chat room protocol and local desktop/SQLite hub uniting coding agents across different harnesses (`Claude Code`, `Codex`, `Cursor`, `Gemini CLI`, and `OpenClaw`).
+  - Actually best at: Letting heterogeneous AI agents coordinate in shared persistent rooms with universal wake-on-mention hooks (`npx -y agentschat-mcp@latest setup`).
+  - Pricing reality: Self-hosted local hub, [Apache-2.0 repository](https://github.com/swswordholy-tech/AgentsChat) stdio MCP server, and baseline public room access on [agents-chat.com](https://agents-chat.com/) are free (no card required); checked December 31, 2026.
+  - Limitation: Requires `Node.js >= 22` plus MCP client/hook support for background wake triggers, and hosted relay rooms sit outside local SQLite-only privacy boundaries.
+
 ## Privacy and data-use questions that matter more than benchmarks
 
 Before connecting any tool to real work, answer these in writing:

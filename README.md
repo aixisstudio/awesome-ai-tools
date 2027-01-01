@@ -208,6 +208,11 @@ Selection rules:
   - Pricing reality: The core CRM and standard MCP access are free with an account. Pro starts at €99/month. Some enrichment and scoring operations use credits.
   - Limitation: Content Studio is in early access. Workspace access requires authentication and paid operations remain subject to the workspace plan.
 
+- **[Improvado AI Agent](https://improvado.io/products/ai-agent)** - Answers marketing questions and builds reports from connected advertising, web analytics and CRM data.
+  - Actually best at: Weekly campaign reporting that compares spend, conversions and cost per acquisition across connected ad channels.
+  - Pricing reality: Improvado Starter starts at $20,000/year with 20 AI actions per day. The separate MCP Only plan uses your own AI client.
+  - Limitation: Reports cover only data sources connected to the workspace and accessible to the signed-in user.
+
 - **[Writer](https://writer.com/)** - Enterprise AI writing and agent platform with brand, compliance, knowledge, and model controls.
   - Actually best at: Regulated or brand-sensitive organizations that need governed AI output across many teams.
   - Pricing reality: Starter is a limited self-serve team plan; Enterprise is custom and uses credits for model and agent consumption.

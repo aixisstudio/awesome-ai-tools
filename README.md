@@ -375,6 +375,12 @@ Selection rules:
   - Trial limits: One lifetime 3-second 480p clip for eligible Google accounts, during daily trial hours and subject to capacity; no permanent free video tier.
   - Limitation: Maximum clip length is 15 seconds; no public API or timeline editor. Check the linked official privacy/terms for uploaded-photo and reuse conditions.
 
+- **[GenPlenty](https://genplenty.com/)** - Animates a still image from a motion prompt.
+  - Actually best at: Comparing the cost of different output resolutions for a product shot before starting a render.
+  - Pricing reality: [Subscription credits](https://genplenty.com/pricing), checked 2027-01-02. The entry annual plan renews at $96 per year.
+  - Trial limits: Signup credits are conditional. Do not count on a recurring free allowance.
+  - Limitation: Unused monthly subscription credits expire even on an annual plan. [Commercial use](https://genplenty.com/terms) requires payment and compliance with the terms.
+
 ## 7. Audio, voice, music, and transcription
 
 - **[ElevenLabs](https://elevenlabs.io/)** - Voice, speech-to-text, dubbing, music, sound effects, conversational agents, and voice cloning platform.

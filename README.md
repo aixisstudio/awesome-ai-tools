@@ -489,6 +489,11 @@ Selection rules:
   - Pricing reality: [MCP discovery](https://sealedin.ai/mcp) is free without an API key; inference is separately prepaid with USDC on Solana. [Token prices](https://sealedin.ai/models) checked December 20, 2026.
   - Limitation: Beta service; uncensored and abliterated labels describe model behavior, not privacy guarantees. Review the [trust boundaries](https://sealedin.ai/trust); the public HTTPS MCP endpoint does not independently attest the inference path.
 
+- **[Kunavo Prices MCP](https://github.com/cooldk/kunavo-prices-mcp)** - Read-only price lookup for an MCP client running Node.js 22 or later.
+  - Actually best at: Comparing up to four model IDs in one snapshot before giving an agent access to paid tools. Unknown IDs are reported separately.
+  - Pricing reality: The MIT reader and [public rates](https://kunavo.com/pricing?utm_source=aixisstudio&utm_medium=directory&utm_campaign=read_only_prices_20270102) are free to check without an account or key (January 2, 2027). Model calls require a separate prepaid service.
+  - Limitation: It fetches only Kunavo's catalog, which may be cached. Filters stay local, but the host sees network metadata. The first page stops at eight models.
+
 ## Privacy and data-use questions that matter more than benchmarks
 
 Before connecting any tool to real work, answer these in writing:
